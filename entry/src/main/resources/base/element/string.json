@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "FrameHarbor：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "FrameHarbor 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "FrameHarbor",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
